@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:164E63,100:312E81&text=HOANG%20THONG%20TOM&fontColor=FFFFFF&fontSize=42&fontAlignY=45&desc=DATA%20SCIENCE%20%26%20ARTIFICIAL%20INTELLIGENCE&descAlignY=65&descSize=15" width="100%" />
+![Profile Header](https://capsule-render.vercel.app/api?type=wave&color=0:0F172A,100:164E63&height=200&section=header&text=HOANG%20THONG%20TOM&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=DATA%20SCIENCE%20%26%20ARTIFICIAL%20INTELLIGENCE&descAlignY=60&descSize=15)
 
 # Hi, I'm Hoang Thong Tom 👋
 
