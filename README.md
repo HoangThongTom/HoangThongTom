@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:312E81&height=220&section=header&text=HOANG%20THONG%20TOM&fontColor=FFFFFF&fontSize=42&fontAlignY=40&desc=DATA%20SCIENCE%20%26%20ARTIFICIAL%20INTELLIGENCE&descAlignY=60&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:164E63,100:312E81&amp;height=220&amp;section=header&amp;text=HOANG%20THONG%20TOM&amp;fontColor=FFFFFF&amp;fontSize=42&amp;fontAlignY=40&amp;desc=DATA%20SCIENCE%20AND%20ARTIFICIAL%20INTELLIGENCE&amp;descAlignY=60&amp;descSize=15" width="100%" />
 
 # Hi, I'm Hoang Thong 👋
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Data+Science+%26+AI+Student;Exploring+Machine+Learning+%26+Deep+Learning;Interested+in+Computer+Vision;Building+AI-powered+Projects;Learning+by+Building+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;pause=1000&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Data+Science+%26+AI+Student;Exploring+Machine+Learning+%26+Deep+Learning;Interested+in+Computer+Vision;Building+AI-powered+Projects;Learning+by+Building+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 *Learning, building, and experimenting with technology.*
