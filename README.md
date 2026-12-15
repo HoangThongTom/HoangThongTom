@@ -1,3 +1,6 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:312E81&height=220&section=header&text=HOANG%20THONG%20TOM&fontColor=FFFFFF&fontSize=42&fontAlignY=40&desc=DATA%20SCIENCE%20%26%20ARTIFICIAL%20INTELLIGENCE&descAlignY=60&descSize=15" width="100%" />
 
 # Hi, I'm Hoang Thong 👋
 
