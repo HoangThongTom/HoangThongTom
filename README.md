@@ -4,7 +4,9 @@
 
 # Hi, I'm Hoang Thong Tom 👋
 
-### Data Science & Artificial Intelligence Student
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Data+Science+%26+AI+Student;Exploring+Machine+Learning+%26+Deep+Learning;Building+AI-powered+Projects;Learning+by+Building+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
 
 *Learning, building, and experimenting with technology.*
 
@@ -156,6 +158,6 @@ I want to develop a strong foundation in AI and software development by building
 
 ### "Learning by building. Improving by experimenting."
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:164E63&height=70&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:164E63&height=110&section=footer&animation=twinkling" width="100%" />
 
 </div>
