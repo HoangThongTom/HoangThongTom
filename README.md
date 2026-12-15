@@ -61,6 +61,15 @@ Technologies I've studied, explored, or used in academic and personal projects.
 ![React](https://skillicons.dev/icons?i=react)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 
+### AI Coding Agents
+
+Tools and AI agents I use to explore ideas, write code, debug, and improve development workflows.
+
+![OpenAI Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)
+![Google Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+
 ### Tools
 
 ![Git](https://skillicons.dev/icons?i=git)
