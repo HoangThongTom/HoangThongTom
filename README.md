@@ -150,6 +150,18 @@ An AI-powered learning platform that transforms documents into interactive lesso
 
 ---
 
+## 📫 Connect With Me
+
+<div align="center">
+
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/hoangthong.208/?locale=vi_VN)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/timtran1008/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hoangtranthong1008@gmail.com)
+
+</div>
+
+---
+
 ## 🎯 My Direction
 
 I want to develop a strong foundation in AI and software development by building practical projects, understanding the underlying algorithms, and continuously improving my engineering skills.
