@@ -106,21 +106,24 @@ A tool designed to turn long gameplay recordings into short highlight videos syn
 
 ---
 
-### 🚦 [SmartTrafficAI](https://github.com/HoangThongTom/SmartTrafficAI)
+### 🚌 [SmartTransit AI](https://github.com/HoangThongTom/SMARTTRANSIT-AI)
 
-**Cloud-based Vehicle Detection & Classification**
+**Machine Learning-based Traffic Congestion Prediction for Ho Chi Minh City**
 
-A cloud-based application that uses computer vision to detect and classify vehicles in traffic images.
+An end-to-end traffic analytics and prediction system that estimates congestion levels for road segments in Ho Chi Minh City using temporal, weather, and historical traffic features.
 
-- Integrates YOLO11n for vehicle detection.
-- Uses FastAPI to provide REST API endpoints.
-- Displays detection results with bounding boxes.
-- Uses Google Cloud services to store images and detection records.
-- Provides a dashboard for viewing detection history and statistics.
+- Analyzes traffic patterns by time, day of week, weather, and special events.
+- Predicts four congestion levels for individual road segments using a Random Forest classifier.
+- Builds a complete pipeline covering mock data generation, preprocessing, model training, REST API, and web dashboard.
+- Uses time-based train/test splitting and historical lag features to reduce data leakage.
+- Visualizes traffic conditions, congestion hotspots, historical trends, and AI predictions.
+- Includes Docker Compose services, API tests, and EDA notebooks.
 
-**Tech Stack:** Python · YOLO11n · OpenCV · FastAPI · React · Google Cloud · Docker
+> **Note:** The project currently uses simulated traffic records with real road coordinates in Ho Chi Minh City. It is designed for learning and demonstration, not live traffic monitoring.
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat&logo=github&logoColor=white)](https://github.com/HoangThongTom/SmartTrafficAI)
+**Tech Stack:** Python · Pandas · NumPy · Scikit-learn · Random Forest · FastAPI · Streamlit · PostgreSQL · Docker · Pytest
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat&logo=github&logoColor=white)](https://github.com/HoangThongTom/SMARTTRANSIT-AI)
 
 ---
 
